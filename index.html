@@ -883,6 +883,78 @@ footer {
   }
 }
 
+
+/* Fondo azul continuo de identidad BENPAX */
+:root {
+  --benpax-blue-bg:
+    radial-gradient(circle at 78% 18%,rgba(223,175,43,.16),transparent 26%),
+    linear-gradient(118deg,#142d22 0%,#183f5d 58%,rgba(36,95,137,.94) 100%);
+}
+body {
+  background-color:#183f5d;
+  background-image:none;
+}
+.services,
+.solutions,
+.modalities,
+.process,
+.about,
+.contact {
+  background:var(--benpax-blue-bg);
+  color:#fff;
+}
+.services-heading h2,
+.section-heading h2,
+.modalities h2,
+.process h2,
+.about h2,
+.contact h2 {
+  color:#fff;
+}
+.services-heading h2 em,
+.section-heading h2 em,
+.modalities h2 em,
+.process h2 em,
+.about h2 em,
+.contact h2 em {
+  color:var(--yellow);
+}
+.services-heading .eyebrow,
+.section-heading .eyebrow,
+.modalities > .container > .eyebrow,
+.process .eyebrow,
+.about .eyebrow,
+.contact .eyebrow {
+  color:var(--yellow);
+}
+.services-heading .eyebrow span,
+.section-heading .eyebrow span,
+.modalities > .container > .eyebrow span,
+.process .eyebrow span,
+.about .eyebrow span,
+.contact .eyebrow span {
+  background:var(--yellow);
+}
+.services-heading > p:last-child,
+.section-heading > p:last-child,
+.about-copy > p,
+.contact-copy > p,
+.process-header > p {
+  color:rgba(255,255,255,.75);
+}
+.services::before,
+.solutions::before,
+.modalities::before,
+.process::before,
+.about::before,
+.contact::before {
+  opacity:.5;
+  background:radial-gradient(circle at 80% 18%,rgba(223,175,43,.14),transparent 34%);
+}
+footer {
+  background:#10251b;
+}
+
 </style>
   </head>
   <body>

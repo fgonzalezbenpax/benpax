@@ -1289,6 +1289,25 @@ footer {
   }
 }
 
+
+/* Corrección final de altura visible: el menú fijo no resta espacio */
+@media (min-width:992px) {
+  .hero {
+    height:100svh;
+    min-height:100svh;
+  }
+
+  .services,
+  .solutions,
+  .modalities,
+  .process,
+  .about,
+  .contact {
+    height:auto;
+    min-height:100svh;
+  }
+}
+
 </style>
   </head>
   <body>

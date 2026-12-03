@@ -1539,6 +1539,17 @@ main > section {
   50% { transform:translateY(-4px); }
 }
 
+
+/* Ajustar Modalidades y Proceso al espacio visible bajo el menú */
+@media (min-width:992px) {
+  .modalities,
+  .process {
+    height:calc(100svh - var(--menu-height));
+    min-height:calc(100svh - var(--menu-height));
+    overflow:hidden;
+  }
+}
+
 </style>
   </head>
   <body>

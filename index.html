@@ -1251,6 +1251,44 @@ footer {
   }
 }
 
+
+/* Ajuste final: las secciones crecen sin cortar su contenido */
+@media (min-width:992px) {
+  .hero {
+    height:calc(100svh - var(--menu-height));
+    min-height:calc(100svh - var(--menu-height));
+    overflow:hidden;
+  }
+
+  .services,
+  .solutions,
+  .modalities,
+  .process,
+  .about,
+  .contact {
+    height:auto;
+    min-height:calc(100svh - var(--menu-height));
+    overflow:visible;
+  }
+
+  .services,
+  .solutions {
+    padding-top:clamp(42px,6vh,78px);
+    padding-bottom:clamp(52px,7vh,88px);
+  }
+
+  .service-card,
+  .solution-card {
+    min-height:clamp(180px,21vh,240px);
+  }
+
+  .modalities,
+  .process {
+    padding-top:clamp(72px,9vh,120px);
+    padding-bottom:clamp(72px,9vh,120px);
+  }
+}
+
 </style>
   </head>
   <body>

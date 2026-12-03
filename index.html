@@ -1530,6 +1530,15 @@ main > section {
   }
 }
 
+
+.section-next-back .section-next-arrow {
+  animation-name:sectionBackBounce;
+}
+@keyframes sectionBackBounce {
+  0%,100% { transform:translateY(0); }
+  50% { transform:translateY(-4px); }
+}
+
 </style>
   </head>
   <body>
@@ -1752,6 +1761,7 @@ main > section {
             <div class="contact-item"><span class="contact-icon-box">⌂</span><span><b>Zona de atención</b>Los Andes, San Felipe, toda la Región de Valparaíso y la Región Metropolitana</span></div>
           </div>
         </div>
+        <a class="section-next section-next-back" href="#inicio" aria-label="Volver al inicio"><span>VOLVER</span><b class="section-next-arrow" aria-hidden="true">↑</b></a>
       </section>
     </main>
 

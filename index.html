@@ -1448,6 +1448,15 @@ footer {
   }
 }
 
+
+/* Desplazamiento continuo: evita dobles saltos entre secciones */
+html {
+  scroll-snap-type:y proximity;
+}
+main > section {
+  scroll-snap-stop:normal;
+}
+
 </style>
   </head>
   <body>

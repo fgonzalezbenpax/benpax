@@ -1466,6 +1466,70 @@ main > section {
   scroll-snap-stop:always;
 }
 
+
+/* Navegación lateral entre secciones */
+.section-next {
+  position:absolute;
+  top:50%;
+  right:clamp(14px,2.2vw,34px);
+  z-index:5;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:10px 13px;
+  border:1px solid rgba(255,255,255,.48);
+  border-radius:999px;
+  color:#fff;
+  background:rgba(24,63,93,.74);
+  box-shadow:0 10px 24px rgba(0,0,0,.2);
+  backdrop-filter:blur(10px);
+  font-size:.66rem;
+  font-weight:800;
+  letter-spacing:.13em;
+  line-height:1;
+  transform:translateY(-50%);
+  transition:background-color .25s ease,transform .25s ease,box-shadow .25s ease;
+}
+.section-next:hover {
+  color:#fff;
+  background:rgba(36,95,137,.94);
+  box-shadow:0 14px 28px rgba(0,0,0,.28);
+  transform:translateY(calc(-50% - 2px));
+}
+.section-next-arrow {
+  display:inline-grid;
+  place-items:center;
+  width:21px;
+  height:21px;
+  border-radius:50%;
+  color:var(--ink);
+  background:var(--yellow);
+  font-size:1rem;
+  line-height:1;
+  animation:sectionNextBounce 1.5s ease-in-out infinite;
+}
+.modalities,
+.process {
+  scroll-margin-top:var(--menu-height);
+}
+@keyframes sectionNextBounce {
+  0%,100% { transform:translateY(0); }
+  50% { transform:translateY(4px); }
+}
+@media (max-width:991.98px) {
+  .section-next {
+    top:auto;
+    right:14px;
+    bottom:17px;
+    padding:9px 11px;
+    font-size:.58rem;
+    transform:none;
+  }
+  .section-next:hover {
+    transform:translateY(-2px);
+  }
+}
+
 </style>
   </head>
   <body>
@@ -1501,6 +1565,7 @@ main > section {
 
     <main id="inicio">
       <section class="section-with-feathers hero" aria-labelledby="hero-title">
+        <a class="section-next" href="#servicios" aria-label="Ir a Servicios"><span>SIGUIENTE</span><b class="section-next-arrow" aria-hidden="true">↓</b></a>
         <div class="container position-relative">
           <div class="row align-items-center gy-4">
             <div class="col-lg-6 hero-copy">
@@ -1528,6 +1593,7 @@ main > section {
       </section>
 
       <section id="servicios" class="section-with-feathers services site-section" aria-labelledby="services-title">
+        <a class="section-next" href="#soluciones" aria-label="Ir a Soluciones"><span>SIGUIENTE</span><b class="section-next-arrow" aria-hidden="true">↓</b></a>
         <div class="container">
           <div class="services-heading">
             <p class="eyebrow"><span></span>Nuestros Servicios consisten en:</p>
@@ -1608,6 +1674,7 @@ main > section {
       </section>
 
       <section id="soluciones" class="section-with-feathers solutions site-section" aria-labelledby="solutions-title">
+        <a class="section-next" href="#modalidades" aria-label="Ir a Modalidades"><span>SIGUIENTE</span><b class="section-next-arrow" aria-hidden="true">↓</b></a>
         <div class="container">
           <div class="section-heading">
             <p class="eyebrow"><span></span>Ofrecemos 4 soluciones para su empresa</p>
@@ -1623,7 +1690,8 @@ main > section {
         </div>
       </section>
 
-      <section class="section-with-feathers modalities" aria-labelledby="modes-title">
+      <section id="modalidades" class="section-with-feathers modalities" aria-labelledby="modes-title">
+        <a class="section-next" href="#proceso" aria-label="Ir a Proceso de trabajo"><span>SIGUIENTE</span><b class="section-next-arrow" aria-hidden="true">↓</b></a>
         <div class="container">
           <p class="eyebrow"><span></span>Nos adaptamos a tu operación</p>
           <h2 id="modes-title">Elige la modalidad que necesita tu empresa</h2>
@@ -1636,7 +1704,8 @@ main > section {
         </div>
       </section>
 
-      <section class="section-with-feathers process" aria-labelledby="process-title">
+      <section id="proceso" class="section-with-feathers process" aria-labelledby="process-title">
+        <a class="section-next" href="#nosotros" aria-label="Ir a Nosotros"><span>SIGUIENTE</span><b class="section-next-arrow" aria-hidden="true">↓</b></a>
         <div class="container">
           <div class="process-header"><div><p class="eyebrow"><span></span>Cómo trabajamos</p><h2 id="process-title">Un proceso claro y cercano</h2></div><p>Desde el primer contacto hasta el seguimiento, sabrás qué estamos haciendo y por qué.</p></div>
           <div class="steps">
@@ -1649,6 +1718,7 @@ main > section {
       </section>
 
       <section id="nosotros" class="section-with-feathers about site-section" aria-labelledby="about-title">
+        <a class="section-next" href="#contacto" aria-label="Ir a Contacto"><span>SIGUIENTE</span><b class="section-next-arrow" aria-hidden="true">↓</b></a>
         <div class="container about-grid">
           <div class="about-mark"><img src="assets/signature/logo-benpax.png" alt="BENPAX Tecnología"></div>
           <div class="about-copy">

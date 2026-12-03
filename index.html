@@ -1180,6 +1180,77 @@ footer {
   background-image:none !important;
 }
 
+
+/* Altura uniforme de secciones en escritorio */
+@media (min-width:992px) {
+  .hero,
+  .services,
+  .solutions,
+  .modalities,
+  .process,
+  .about,
+  .contact {
+    height:calc(100svh - var(--menu-height));
+    min-height:calc(100svh - var(--menu-height));
+  }
+
+  .services,
+  .solutions,
+  .modalities,
+  .process,
+  .about,
+  .contact {
+    overflow:hidden;
+  }
+
+  .services,
+  .solutions {
+    padding-top:clamp(34px,5vh,70px);
+    padding-bottom:clamp(34px,5vh,70px);
+  }
+
+  .services-heading,
+  .section-heading {
+    margin-bottom:clamp(14px,2.2vh,28px);
+  }
+
+  .service-card,
+  .solution-card {
+    min-height:clamp(165px,20vh,225px);
+  }
+
+  .solution-card {
+    padding:clamp(20px,2.4vh,31px) clamp(22px,2vw,29px);
+  }
+
+  .modalities,
+  .process {
+    padding-top:clamp(48px,7vh,90px);
+    padding-bottom:clamp(48px,7vh,90px);
+  }
+
+  .about,
+  .contact {
+    padding-top:clamp(42px,6vh,78px);
+    padding-bottom:clamp(42px,6vh,78px);
+  }
+}
+
+/* En pantallas pequeñas se prioriza mostrar todo el contenido */
+@media (max-width:991.98px) {
+  .hero,
+  .services,
+  .solutions,
+  .modalities,
+  .process,
+  .about,
+  .contact {
+    height:auto;
+    min-height:calc(100svh - var(--menu-height));
+    overflow:visible;
+  }
+}
+
 </style>
   </head>
   <body>

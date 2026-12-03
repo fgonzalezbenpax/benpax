@@ -1119,6 +1119,48 @@ footer {
   }
 }
 
+
+/* Fondo único y continuo para toda la página */
+body {
+  background-color:#183f5d !important;
+  background-image:var(--benpax-blue-bg) !important;
+  background-repeat:no-repeat !important;
+  background-position:center top !important;
+  background-size:cover !important;
+  background-attachment:fixed !important;
+}
+.hero,
+.services,
+.solutions,
+.modalities,
+.process,
+.about,
+.contact {
+  background:transparent !important;
+  background-image:none !important;
+}
+.hero::before,
+.hero::after,
+.services::before,
+.services::after,
+.solutions::before,
+.solutions::after,
+.modalities::before,
+.modalities::after,
+.process::before,
+.process::after,
+.about::before,
+.about::after,
+.contact::before,
+.contact::after {
+  display:none !important;
+  content:none !important;
+}
+footer {
+  background:transparent !important;
+  background-image:none !important;
+}
+
 </style>
   </head>
   <body>

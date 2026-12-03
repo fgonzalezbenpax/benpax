@@ -1457,6 +1457,15 @@ main > section {
   scroll-snap-stop:normal;
 }
 
+
+/* Restaurar salto controlado entre secciones */
+html {
+  scroll-snap-type:y mandatory;
+}
+main > section {
+  scroll-snap-stop:always;
+}
+
 </style>
   </head>
   <body>

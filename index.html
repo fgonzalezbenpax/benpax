@@ -1308,6 +1308,88 @@ footer {
   }
 }
 
+
+/* Ajuste de una pantalla para Servicios y Soluciones */
+@media (min-width:992px) {
+  .services,
+  .solutions {
+    height:calc(100svh - var(--menu-height));
+    min-height:calc(100svh - var(--menu-height));
+    overflow:hidden;
+    padding-top:clamp(20px,2.6vh,30px);
+    padding-bottom:clamp(24px,3.5vh,42px);
+  }
+
+  .services-heading,
+  .section-heading {
+    margin-bottom:clamp(10px,1.6vh,18px);
+  }
+
+  .services-heading h2,
+  .section-heading h2 {
+    font-size:clamp(2.15rem,3vw,3.1rem);
+    line-height:1.04;
+  }
+
+  .services-heading > p:last-child,
+  .section-heading > p:last-child {
+    font-size:clamp(.78rem,.82vw,.9rem);
+    line-height:1.42;
+  }
+
+  .service-grid,
+  .solution-grid {
+    gap:clamp(10px,1vw,16px);
+  }
+
+  .service-card {
+    min-height:0;
+    padding:clamp(12px,1.8vh,20px) clamp(16px,1.5vw,24px);
+  }
+
+  .service-icon {
+    width:clamp(40px,4.2vh,50px);
+    height:clamp(40px,4.2vh,50px);
+    margin-bottom:clamp(9px,1.4vh,15px);
+  }
+
+  .service-card h3 {
+    margin-bottom:clamp(6px,1vh,10px);
+    font-size:clamp(1.04rem,1.15vw,1.18rem);
+  }
+
+  .service-card ul {
+    gap:clamp(3px,.55vh,6px);
+  }
+
+  .service-card li {
+    font-size:clamp(.78rem,.82vw,.9rem);
+    line-height:1.35;
+  }
+
+  .solution-card {
+    min-height:0;
+    padding:clamp(15px,1.9vh,22px) clamp(18px,1.7vw,26px);
+  }
+
+  .solution-card h3 {
+    margin-bottom:clamp(6px,1vh,10px);
+    font-size:clamp(1.16rem,1.35vw,1.36rem);
+  }
+
+  .solution-card p {
+    margin-bottom:clamp(7px,1vh,10px);
+    font-size:clamp(.84rem,.9vw,.94rem);
+    line-height:1.45;
+  }
+
+  .solution-card ul {
+    gap:clamp(3px,.5vh,6px);
+    font-size:clamp(.78rem,.82vw,.88rem);
+    line-height:1.42;
+  }
+}
+
 </style>
   </head>
   <body>

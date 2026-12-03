@@ -1079,6 +1079,46 @@ footer {
   line-height:1.55;
 }
 
+
+/* Igualar visualmente el fondo del Hero en toda la página */
+.services,
+.solutions,
+.modalities,
+.process,
+.about,
+.contact {
+  background:var(--benpax-blue-bg) !important;
+  background-image:var(--benpax-blue-bg) !important;
+  background-attachment:fixed;
+  background-size:cover;
+  background-position:center top;
+}
+.services::before,
+.solutions::before,
+.modalities::before,
+.process::before,
+.about::before,
+.contact::before {
+  display:none;
+  content:none;
+}
+.services .service-card li {
+  font-size:clamp(.86rem,1vw,1rem);
+  line-height:1.58;
+}
+.services .service-card h3 {
+  font-size:clamp(1.14rem,1.35vw,1.32rem);
+}
+@media (min-width:1200px) {
+  .services .service-card {
+    min-height:clamp(200px,23vh,270px);
+  }
+  .services .service-card li {
+    font-size:clamp(.84rem,.9vw,.98rem);
+    line-height:1.52;
+  }
+}
+
 </style>
   </head>
   <body>
@@ -1216,15 +1256,7 @@ footer {
             
             </article>
 
-            <article class="service-card service-softland">
-              <img class="softland-logo" src="assets/brands/logotipo-softland.svg" alt="Softland">
-              <div>
-                <span class="service-tag">Experiencia especializada</span>
-                <h3>SOFTLAND ERP</h3>
-                <p>Respaldos, actualizaciones, mantenciones y soporte a usuarios para mantener el sistema disponible y protegido.</p>
-              </div>
-            </article>
-          </div>
+            </div>
 
           <div class="services-cta">
             <p><strong>¿Necesitas ayuda?</strong> Nos ocupamos de la tecnología para que tu empresa pueda seguir trabajando.</p>
@@ -1281,7 +1313,7 @@ footer {
             <h2 id="about-title">Tecnología cercana, responsable y con seguimiento</h2>
             <p>BENPAX Tecnología acompaña a empresas y usuarios con soluciones informáticas claras, atención personalizada y soporte que responde. Trabajamos de forma remota y presencial en Los Andes y sus alrededores.</p>
             <div class="values">
-              <div class="value"><strong>Cercanía</strong><span>Atención directa y fácil de entender.</span></div>
+              <div class="value"><strong>Cercanía</strong><span>Apoyo permanente al usuario.</span></div>
               <div class="value"><strong>Responsabilidad</strong><span>Compromiso con cada requerimiento.</span></div>
               <div class="value"><strong>Transparencia</strong><span>Soluciones explicadas con claridad.</span></div>
               <div class="value"><strong>Seguimiento</strong><span>Acompañamiento después del servicio.</span></div>

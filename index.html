@@ -1550,6 +1550,12 @@ main > section {
   }
 }
 
+/* Portada clara en 5 segundos */
+.hero .hero-description { color:#fff; }
+.hero .hero-zone { margin:-8px 0 22px; color:#f0c757; font-size:.92rem; font-weight:600; }
+.navbar .nav-support { background:transparent; border:1px solid #cfd8d2; color:#183f5d!important; box-shadow:none; font-weight:600; }
+.navbar .nav-support:hover { background:#eef3ef; color:#183f5d!important; box-shadow:none; }
+@media (max-width:991px) { html { scroll-snap-type:none; } .hero .hero-zone { font-size:.8rem; margin-bottom:16px; } }
 </style>
       <link rel="canonical" href="https://benpax.cl/">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -1585,7 +1591,6 @@ main > section {
               <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
             </ul>
             <div class="nav-actions">
-              <a class="btn btn-brand btn-nav btn-contact" href="#contacto"><span class="contact-icon" aria-hidden="true">✉</span> Escríbenos</a>
               <a class="btn btn-brand btn-nav btn-whatsapp" href="https://wa.me/56965862954?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20BENPAX%20Tecnolog%C3%ADa." target="_blank" rel="noopener" aria-label="Contactar a BENPAX por WhatsApp">
                 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3a12.76 12.76 0 0 0-10.9 19.39L3 29l6.82-2.08A12.8 12.8 0 1 0 16.04 3Zm0 23.42a10.6 10.6 0 0 1-5.41-1.48l-.39-.23-4.05 1.23 1.25-3.94-.25-.4a10.65 10.65 0 1 1 8.85 4.82Zm5.84-7.97c-.32-.16-1.89-.93-2.18-1.04-.29-.1-.5-.16-.71.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.71-1.71-.98-2.35-.26-.62-.52-.54-.71-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65 0 1.56 1.14 3.07 1.3 3.28.16.21 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.89-.77 2.16-1.51.27-.74.27-1.38.19-1.51-.08-.13-.29-.21-.61-.37Z"/></svg>
                 WhatsApp
@@ -1605,10 +1610,11 @@ main > section {
             <div class="col-lg-6 hero-copy">
               <p class="eyebrow reveal"><span></span>Tecnología con propósito</p>
               <h1 id="hero-title" class="reveal reveal-delay-1">Soporte informático<br>para su empresa<br><em>y sus usuarios.</em></h1>
-              <p class="hero-description reveal reveal-delay-2">Atención cercana, clara y humana, preocupada por cada usuario y por la continuidad de su trabajo.</p>
+              <p class="hero-description reveal reveal-delay-2">Que su equipo siga trabajando: atención cercana, remota o presencial.</p>
+              <p class="hero-zone reveal reveal-delay-2">Los Andes · San Felipe · Región de Valparaíso · Región Metropolitana</p>
               <div class="hero-actions reveal reveal-delay-3">
-                <a class="hero-btn-primary" href="#contacto">Conversemos <span aria-hidden="true">↗</span></a>
-                <a class="hero-btn-secondary" href="https://wa.me/56965862954?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20BENPAX%20Tecnolog%C3%ADa." target="_blank" rel="noopener">Escríbenos por WhatsApp <span aria-hidden="true">↗</span></a>
+                <a class="hero-btn-primary" href="https://wa.me/56965862954?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20BENPAX%20Tecnolog%C3%ADa." target="_blank" rel="noopener">Escríbanos por WhatsApp <span aria-hidden="true">↗</span></a>
+                <a class="hero-btn-secondary" href="#contacto">Conversemos <span aria-hidden="true">↗</span></a>
               </div>
               <div class="hero-proof reveal reveal-delay-4">
                 <span>Atención cercana</span>
@@ -1727,8 +1733,8 @@ main > section {
       <section id="modalidades" class="section-with-feathers modalities" aria-labelledby="modes-title">
         <a class="section-next" href="#proceso" aria-label="Ir a Proceso de trabajo"><span>SIGUIENTE</span><b class="section-next-arrow" aria-hidden="true">↓</b></a>
         <div class="container">
-          <p class="eyebrow"><span></span>Nos adaptamos a tu operación</p>
-          <h2 id="modes-title">Elige la modalidad que necesita tu empresa</h2>
+          <p class="eyebrow"><span></span>Nos adaptamos a su operación</p>
+          <h2 id="modes-title">Elija la modalidad que necesita su empresa</h2>
           <div class="mode-grid">
             <article class="mode"><span aria-hidden="true">↗</span><h3>Soporte remoto</h3><p>Respuesta ágil para resolver incidencias sin esperar una visita.</p></article>
             <article class="mode"><span aria-hidden="true">⌂</span><h3>Atención presencial</h3><p>Servicio en terreno para empresas de Los Andes y alrededores.</p></article>
@@ -1743,7 +1749,7 @@ main > section {
         <div class="container">
           <div class="process-header"><div><p class="eyebrow"><span></span>Cómo trabajamos</p><h2 id="process-title">Un proceso claro y cercano</h2></div><p>Desde el primer contacto hasta el seguimiento, sabrás qué estamos haciendo y por qué.</p></div>
           <div class="steps">
-            <article class="step"><strong>Paso 1</strong><h3>Nos cuentas</h3><p>Escuchamos la necesidad y reunimos los antecedentes.</p></article>
+            <article class="step"><strong>Paso 1</strong><h3>Nos cuenta</h3><p>Escuchamos la necesidad y reunimos los antecedentes.</p></article>
             <article class="step"><strong>Paso 2</strong><h3>Diagnosticamos</h3><p>Revisamos el problema y definimos la mejor alternativa.</p></article>
             <article class="step"><strong>Paso 3</strong><h3>Implementamos</h3><p>Ejecutamos la solución con orden y comunicación.</p></article>
             <article class="step"><strong>Paso 4</strong><h3>Acompañamos</h3><p>Verificamos el resultado y damos seguimiento.</p></article>
@@ -1773,10 +1779,10 @@ main > section {
         <div class="container contact-grid">
           <div class="contact-copy">
             <p class="eyebrow"><span></span>Contacto</p>
-            <h2 id="contact-title">Conversemos sobre lo que necesita tu empresa</h2>
-            <p>Cuéntanos tu requerimiento. Podemos atenderte de manera remota o presencial en Los Andes y sus alrededores.</p>
+            <h2 id="contact-title">Conversemos sobre lo que necesita su empresa</h2>
+            <p>Cuéntenos su requerimiento. Podemos atenderle de manera remota o presencial en Los Andes y sus alrededores.</p>
             <div class="contact-actions">
-              <a class="btn btn-brand btn-contact" href="mailto:contacto@benpax.cl"><span class="contact-icon" aria-hidden="true">✉</span> Escríbenos</a>
+              <a class="btn btn-brand btn-contact" href="mailto:contacto@benpax.cl"><span class="contact-icon" aria-hidden="true">✉</span> Escríbanos</a>
               <a class="btn btn-brand btn-whatsapp" href="https://wa.me/56965862954?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20BENPAX%20Tecnolog%C3%ADa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.5 4.1 1.6 5.9L.2 24l6.5-1.7c1.8 1 3.8 1.5 5.8 1.5h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.3-6.2-3.9-8.5Zm-8.4 18.1H12c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 0 1-1.5-5.2C1.9 6.3 6.3 1.9 12 1.9c2.8 0 5.4 1.1 7.4 3.1 2 2 3.1 4.6 3.1 7.4 0 5.7-4.7 10.2-10.4 10.2Zm5.7-7.6c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.6-.8-2.7-1.5-3.8-3.3-.3-.5.3-.5.8-1.7.1-.2 0-.4 0-.5-.1-.1-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1 2.9 1.1 3.1c.1.2 2 3.1 4.9 4.3.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.3Z"/></svg>WhatsApp</a>
             </div>
           </div>

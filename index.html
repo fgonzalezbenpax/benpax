@@ -1604,6 +1604,24 @@ main > section {
   #servicios .section-next { top:auto; bottom:6px; right:4px; transform:scale(.85); transform-origin:bottom right; animation:none; }
   #servicios .services-heading h2 em { margin-left:.25em; }
 }
+/* Soluciones completas en una pantalla */
+@media (min-width:992px) {
+  #soluciones.solutions { height:auto; min-height:calc(100svh - var(--menu-height)); padding:18px 0; scroll-margin-top:var(--menu-height); display:flex; align-items:center; }
+  #soluciones > .container { width:100%; }
+  #soluciones .container > :first-child { display:grid; grid-template-columns:1.3fr .7fr; gap:4px 40px; align-items:end; margin:0; }
+  #soluciones h2 { margin:0; font-size:2.2rem; line-height:1.1; }
+  #soluciones h2 br { display:none; }
+  #soluciones .eyebrow { margin:0 0 4px; }
+  #soluciones .container > :first-child > p:last-child { margin:0; font-size:.95rem; line-height:1.45; color:#fff; }
+  #soluciones .solution-grid { gap:12px; margin-top:16px; }
+  #soluciones .solution-card { display:grid; grid-template-columns:auto 1fr; align-content:start; align-items:baseline; gap:6px 12px; min-height:0; padding:14px 20px; }
+  #soluciones .solution-card > * { grid-column:1/-1; margin:0; }
+  #soluciones .solution-card > :first-child { grid-column:1; }
+  #soluciones .solution-card > h3 { grid-column:2; font-size:1.2rem; }
+  #soluciones .solution-card p { font-size:.95rem; line-height:1.4; color:#fff; }
+  #soluciones .solution-card li { margin:0; font-size:.92rem; line-height:1.45; color:rgba(255,255,255,.88); }
+  #soluciones .section-next { top:auto; bottom:6px; right:4px; transform:scale(.85); transform-origin:bottom right; animation:none; }
+}
 </style>
       <link rel="canonical" href="https://benpax.cl/">
     <link rel="icon" type="image/png" href="favicon.png">

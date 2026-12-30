@@ -1586,6 +1586,24 @@ main > section {
 @media (min-width:992px) { .contact .section-next-back { top:auto; bottom:28px; right:28px; transform:none; animation:none; } }
 .contact a.contact-item > span:last-child { font-size:clamp(1.05rem,4.6vw,1.35rem); font-weight:600; }
 .contact a.contact-item b { font-size:1.15rem; }
+/* Servicios completos en una pantalla */
+@media (min-width:992px) {
+  #servicios.services { height:auto; min-height:calc(100svh - var(--menu-height)); padding:22px 0; scroll-margin-top:var(--menu-height); display:flex; align-items:center; }
+  #servicios > .container { width:100%; }
+  #servicios .services-heading { display:grid; grid-template-columns:1.25fr .75fr; gap:4px 40px; align-items:end; margin:0; }
+  #servicios .services-heading .eyebrow { grid-column:1/-1; margin:0 0 4px; }
+  #servicios .services-heading h2 { margin:0; font-size:2.2rem; line-height:1.1; }
+  #servicios .services-heading h2 br { display:none; }
+  #servicios .services-heading > p:last-child { margin:0; font-size:.95rem; line-height:1.45; color:#fff; }
+  #servicios .service-grid { gap:14px; margin-top:18px; }
+  #servicios .service-card { display:grid; grid-template-columns:44px 1fr; align-content:start; align-items:center; gap:10px 14px; min-height:0; padding:18px 22px; }
+  #servicios .service-icon { width:44px; height:44px; margin:0; }
+  #servicios .service-card h3 { margin:0; font-size:1.3rem; }
+  #servicios .service-card ul { grid-column:1/-1; margin:0; font-size:1rem; line-height:1.45; }
+  #servicios .service-card li { margin:0 0 3px; font-size:1rem; color:#3f4b46; }
+  #servicios .section-next { top:auto; bottom:6px; right:4px; transform:scale(.85); transform-origin:bottom right; animation:none; }
+  #servicios .services-heading h2 em { margin-left:.25em; }
+}
 </style>
       <link rel="canonical" href="https://benpax.cl/">
     <link rel="icon" type="image/png" href="favicon.png">
